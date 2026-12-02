@@ -30,7 +30,7 @@
 | 原始目录 | `Java/21BookManagementSystem` |
 | 早期聚合仓库 | [`Java-Demo`](https://github.com/YuZhangWang/Java-Demo) |
 | 独立仓库 | [`JavaBookManagementSystem`](https://github.com/YuZhangWang/JavaBookManagementSystem) |
-| 配套博客 | [Book Management System](https://yuzhang.wang/project-java-book-management-system/) |
+| 配套博客 | [Book Management System](https://yuzhang.wang/262-java-book-management-system/) |
 
 ## 目录结构
 
@@ -139,7 +139,7 @@ body {
 
 ## 相关文章
 
-- 博客文章：[Book Management System](https://yuzhang.wang/project-java-book-management-system/)
+- 博客文章：[Book Management System](https://yuzhang.wang/262-java-book-management-system/)
 - GitHub 仓库：[JavaBookManagementSystem](https://github.com/YuZhangWang/JavaBookManagementSystem)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
